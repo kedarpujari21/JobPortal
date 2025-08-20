@@ -1,0 +1,19 @@
+import Sort from "../FindJobs/Sort";
+import { talents } from "../TalentData";
+import TalentCard from "./TalentCard";
+
+const Talents=()=>{
+   return <div className="px-3">
+     <div className="flex justify-between">
+        <div className="text-3xl font-semibold">Hire Smart</div>
+        <Sort/>
+     </div>
+
+        <div className="mt-10 flex flex-wrap gap-5 justify-between">
+          {
+            talents.map((talent,index)=><TalentCard key={index} {...talent}/>)
+          }
+        </div>
+   </div>
+}
+export default Talents;
